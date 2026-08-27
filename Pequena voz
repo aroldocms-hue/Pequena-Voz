@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Equipe de Canto Infantil</title>
+  <style>
+    :root {
+      --primary: #4A90E2;
+      --secondary: #FF6B6B;
+      --bg: #F4F7F6;
+      --card-bg: #FFFFFF;
+      --text: #2C3E50;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+      align-items: center;
+    }
+
+    header {
+      width: 100%;
+      background: linear-gradient(135deg, var(--primary), #6C5CE7);
+      color: white;
+      text-align: center;
+      padding: 3rem 1rem;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 0.5rem;
+    }
+
+    header p {
+      font-size: 1.1rem;
+      opacity: 0.9;
+    }
+
+    nav {
+      margin-top: 1.5rem;
+      display: flex;
+      justify-content: center;
+      gap: 1.5rem;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: 600;
+      opacity: 0.9;
+    }
+
+    main {
+      width: 100%;
+      max-width: 900px;
+      padding: 2rem 1rem;
+      flex: 1;
+    }
+
+    .about-card {
+      background: var(--card-bg);
+      border-radius: 12px;
+      padding: 2rem;
+      margin-bottom: 2rem;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+      text-align: center;
+    }
+
+    .about-card h2 {
+      color: var(--primary);
+      margin-bottom: 1rem;
+    }
+
+    .about-card p {
+      line-height: 1.6;
+      font-size: 1.05rem;
+    }
+
+    .members-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 1.5rem;
+      margin-top: 2rem;
+    }
+
+    .member-card {
+      background: var(--card-bg);
+      padding: 1.5rem;
+      border-radius: 10px;
+      text-align: center;
+      border-top: 4px solid var(--secondary);
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    }
+
+    .member-avatar {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin: 0 auto 1rem auto;
+      display: block;
+      border: 3px solid var(--primary);
+      background-color: #E2E8F0;
+    }
+
+    .member-card h3 {
+      font-size: 1.25rem;
+      color: var(--text);
+    }
+
+    footer {
+      width: 100%;
+      background-color: #1E272C;
+      color: #A0AAB0;
+      text-align: center;
+      padding: 1.5rem 1rem;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Equipe de Canto Infantil</h1>
+    <p>Vozes talentosas unidas pela música</p>
+    <nav>
+      <a href="#inicio">Home</a>
+      <a href="#sobre">Equipes</a>
+      <a href="#fotos">Fotos</a>
+      <a href="#agenda">Agenda</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="about-card" id="sobre">
+      <h2>Sobre o Grupo</h2>
+      <p>
+        Somos um grupo vocal formado por 4 crianças talentosas e apaixonadas pela música.
+        Unimos nossas vozes para levar harmonia, diversão e energia em cada apresentação!
+      </p>
+
+      <div class="members-grid">
+        <!-- Romeo (O menorzinho) -->
+        <div class="member-card">
+          <img src="https://i.postimg.cc/4dKJfGbw/IMG-20250312-WA0178.jpg" alt="Foto do Romeo" class="member-avatar">
+          <h3>Romeo</h3>
+        </div>
+
+        <!-- Laura (A menina) -->
+        <div class="member-card">
+          <img src="https://i.postimg.cc/1RJg5RQz/IMG-20260801-WA0136.jpg" alt="Foto da Laura" class="member-avatar">
+          <h3>Laura</h3>
+        </div>
+
+        <!-- Leo (Camisa clara listrada) -->
+        <div class="member-card">
+          <img
+src=https://i.postimg.cc/XvsMBP7T/IMG-20260802-WA0065.jpg            " alt="Foto do Leo" class="member-avatar">
+          <h3>Leo</h3>
+        </div>
+
+        <!-- Ricardo (De óculos e camisa escura) -->
+        <div class="member-card">
+          <img src="https://i.postimg.cc/02kBDfh1/IMG-20250120-WA0100.jpg" alt="Foto do Ricardo" class="member-avatar">
+          <h3>Ricardo</h3>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Criado em Agosto de 2026</p>
+    <p>&copy; 2026 Equipe de Canto. Todos os direitos reservados.</p>
+  </footer>
+
+</body>
+</html>
